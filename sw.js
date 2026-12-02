@@ -2,7 +2,7 @@
    전략: 네트워크 우선(network-first) → 새 버전이 즉시 반영된다.
    Supabase(family_sync)와 /api/ 요청은 절대 캐시하지 않고 그대로 네트워크로 통과.
    오프라인일 때만 마지막으로 받아 둔 화면/정적 파일로 뜬다. */
-const CACHE = 'work-dashboard-v3-3';
+const CACHE = 'work-dashboard-v3-4';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon-180.png'];
 
 self.addEventListener('install', event => {
